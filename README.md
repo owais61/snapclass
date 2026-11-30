@@ -1,1 +1,1 @@
-# snapclass
+# ai-attendance-project-app
