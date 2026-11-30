@@ -1,7 +1,7 @@
 import streamlit as st
 
 # TODO: apna naam yahan likho
-AUTHOR_NAME = "Your Name"
+AUTHOR_NAME = "owais"
 
 
 def _footer(color):
