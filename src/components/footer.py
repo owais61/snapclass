@@ -1,6 +1,5 @@
 import streamlit as st
 
-# TODO: apna naam yahan likho
 AUTHOR_NAME = "owais"
 
 

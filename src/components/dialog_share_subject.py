@@ -6,7 +6,7 @@ import io
 
 @st.dialog("Share Class Link")
 def share_subject_dialog(subject_name, subject_code):
-    # APP_URL Streamlit secrets me set karo, e.g. https://yourname-snapclass.streamlit.app
+    # Base URL of the deployed app, configured in Streamlit secrets
     app_domain = st.secrets.get("APP_URL", "https://your-app.streamlit.app").rstrip("/")
     join_url = f"{app_domain}/?join-code={subject_code}"
 
