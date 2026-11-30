@@ -6,7 +6,8 @@ import io
 
 @st.dialog("Share Class Link")
 def share_subject_dialog(subject_name, subject_code):
-    app_domain = "snapclass-main.streamlit.app"
+    # APP_URL Streamlit secrets me set karo, e.g. https://yourname-snapclass.streamlit.app
+    app_domain = st.secrets.get("APP_URL", "https://your-app.streamlit.app").rstrip("/")
     join_url = f"{app_domain}/?join-code={subject_code}"
 
     st.header("Scan to Join")
